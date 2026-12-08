@@ -210,6 +210,48 @@ body, html {
     height: auto;
 }
 
+.context {
+    width: 65px;
+    height: 65px;
+    position:fixed;
+    border: 0.5px solid white;
+    margin-left: 90%;
+    margin-top: 2em;
+    opacity: 1;
+}
+
+.context img {
+    width:100%;
+    height: auto;
+}
+
+.context:hover {
+    scale: 105%;
+    transition: 0.15s;
+
+    .hidden {
+        animation: appearonHover ease-in-out 0.5s forwards;
+    }
+}
+
+.hidden {
+    width: 400px;
+    height: 200px;
+    position:fixed;
+
+    margin-left:-23em;
+    margin-top:0.75em;
+    background-color: black;
+    border: 0.5px solid white;
+    opacity: 0;
+    text-align:right;
+    overflow-wrap: break-word;
+
+    padding-left: 1em;
+    padding-right: 1em;
+    pointer-events: none
+}
+
 /* IDS, TO BE USED ONCE */
 #navigation {
     text-align: center;
@@ -409,5 +451,14 @@ body, html {
     }
     100% {
     transform: rotate(1deg);
+    }
+}
+
+@keyframes appearonHover {
+    0% {
+    opacity: 0;
+    }
+    100% {
+    opacity: 0.8;
     }
 }
