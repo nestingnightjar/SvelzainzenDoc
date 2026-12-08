@@ -15,6 +15,21 @@ body, html {
     display:flex;
 }
 
+.menu {
+    background-color: black;
+    border: 0.5px solid white;
+    width: 55px;
+    height: 55px;
+    margin-top: 1.5em;
+    margin-left: -1.1em;
+    position:fixed;
+}
+
+.menu img {
+    width: 100%;
+    height: auto;
+}
+
 .informationLayout {
     display: grid;
     grid-template-columns: minmax(300px, 35%) minmax(0, 1fr);
@@ -301,7 +316,7 @@ body, html {
 #escape {
     margin-top:1.5em;
     height: auto;
-    max-height: 50.4vh;
+    max-height: 60.4vh;
     width: 105%;
     overflow-y: auto; 
     padding-right: 25px;
